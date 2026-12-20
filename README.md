@@ -19,6 +19,8 @@ cd deepin-kitty-backup
 
 ## 还原命令
 
+> 全新的 Deepin 如果还没有 git，先执行：`sudo apt-get update && sudo apt-get install -y git`
+
 ```bash
 git clone https://github.com/ldmuggle/deepin-kitty-backup.git
 cd deepin-kitty-backup
@@ -33,6 +35,14 @@ cd deepin-kitty-backup
 - `-h` / `--help`：显示帮助
 
 还原脚本**必须用普通用户运行，不要 `sudo ./restore.sh`**；需要安装系统包时脚本会单独调用 `sudo apt-get`。
+
+## 自足性说明
+
+- **用户态文件完全自足**：Kitty 本体、字体、Starship、CLI 工具和全部配置都在仓库 `payload/` 内，不需要再从网上下载任何发布包；只有 `git clone` 需要网络。
+- **不是零命令**：`git clone` 只下载仓库，必须再运行一次 `./restore.sh` 才会写入 HOME 并完成配置。
+- **系统前提**：Deepin 25 x86_64 桌面环境；glibc、X11/Wayland、OpenGL、fontconfig 等桌面基础库由系统自带。
+- **可选系统组件**：主题图标监听需要 `python3-dbus`、`python3-gi`、`gir1.2-gdkpixbuf-2.0`；yazi 视频/PDF/压缩包预览需要 `ffmpeg`、`poppler-utils`、`p7zip-full` 等。`--install-deps` 会用 apt 安装缺失项（需要网络和 sudo 权限）；完全离线可用 `--no-deps`，但图标会固定深色，yazi 部分预览不可用。
+- **登录态**：GitHub CLI 的 token 不包含在仓库中；纯 Kitty 使用不需要它，需要 GitHub 面板/推送时再执行 `gh auth login`。
 
 ## 还原后会得到什么
 
