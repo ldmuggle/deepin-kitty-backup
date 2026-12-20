@@ -1,0 +1,23 @@
+{
+  "disable_warnings": [
+    "41012"
+  ],
+  "entry_points": [
+    {
+      "name": "fragment_main",
+      "stage": "fragment"
+    },
+    {
+      "name": "vertex_main",
+      "stage": "vertex"
+    }
+  ],
+  "imports": [
+    "background",
+    "utils"
+  ],
+  "module": "",
+  "path": "padding.slang",
+  "specializable_variables": {},
+  "text": ""
+}

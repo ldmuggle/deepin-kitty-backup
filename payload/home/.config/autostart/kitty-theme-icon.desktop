@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kitty Theme Icon
+Comment=Switch Kitty DinkDonk icon between dark and light to match the Deepin theme
+Exec=/usr/bin/python3 /home/lddeepin/.local/bin/kitty-theme-icon
+Hidden=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

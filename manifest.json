@@ -1,0 +1,69 @@
+{
+  "name": "kitty-backup",
+  "description": "Full offline backup of the Kitty terminal environment (Kitty, fonts, shell, prompt, CLI tools and Tokyo Night configs)",
+  "created": "2026-12-20T17:05:25+08:00",
+  "source": {
+    "host": "lddeepin-PC",
+    "user": "lddeepin",
+    "os": "Deepin 25",
+    "arch": "x86_64",
+    "home": "/home/lddeepin"
+  },
+  "target": "Fresh Deepin (x86_64) user environment",
+  "included": {
+    "kitty": "~/.local/opt/kitty + ~/.local/bin/kitty + ~/.config/kitty + desktop entry",
+    "theme_icons": "~/.local/share/kitty-theme-icons + kitty-theme-icon watcher + autostart",
+    "fonts": "Maple Mono NF CN (Regular/Bold/Italic/BoldItalic)",
+    "prompt": "Starship + ~/.config/starship.toml",
+    "shell": "~/.bashrc, ~/.bash_aliases, ~/.inputrc",
+    "tools": [
+      "fzf",
+      "zoxide",
+      "eza",
+      "bat",
+      "fd",
+      "rg",
+      "delta",
+      "btop",
+      "yazi",
+      "ya",
+      "lazygit",
+      "zellij",
+      "gh"
+    ],
+    "configs": [
+      "~/.config/bat/themes/tokyo-night.tmTheme",
+      "~/.config/btop/btop.conf",
+      "~/.config/btop/themes/tokyo-night.theme",
+      "~/.config/zellij/config.kdl",
+      "~/.config/lazygit/config.yml",
+      "bash completion for bat/fd/rg"
+    ],
+    "git": "delta pager + Tokyo Night syntax + zdiff3 + gh credential helper"
+  },
+  "excluded": [
+    "credentials (gh token, SSH/GPG keys)",
+    "WezTerm",
+    "Deepin Zones",
+    "DSH TUI profile/plugins/sessions",
+    "browser data",
+    "workspace project files"
+  ],
+  "versions": {
+    "kitty": "kitty 0.51.1 created by Kovid Goyal",
+    "starship": "starship 1.28.1",
+    "fzf": "0.76.0 (96b2a980)",
+    "zoxide": "zoxide 0.11.0",
+    "eza": "eza eza - A modern, maintained replacement for ls",
+    "bat": "bat 0.27.0 (a1a7917)",
+    "fd": "fd 10.5.2",
+    "rg": "ripgrep 16.0.0 (rev 669cb4c755)",
+    "delta": "delta 0.25.0",
+    "btop": "btop version: \u001b[1m1.4.8+87bb161\u001b[0m",
+    "yazi": "Yazi",
+    "ya": "Ya",
+    "lazygit": "commit=3cabfd90fd2eef7dac055785277f80218f880cd4, build date=2026-12-12T15:22:26Z, build source=binaryRelease, version=0.68.0, os=linux, arch=amd64, git version=2.51.0",
+    "zellij": "zellij 0.46.1",
+    "gh": "gh version 2.108.0 (2026-12-16)"
+  }
+}

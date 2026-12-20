@@ -1,0 +1,18 @@
+{
+  "disable_warnings": [],
+  "entry_points": [
+    {
+      "name": "fragment_main",
+      "stage": "fragment"
+    },
+    {
+      "name": "vertex_main",
+      "stage": "vertex"
+    }
+  ],
+  "imports": [],
+  "module": "",
+  "path": "tint.slang",
+  "specializable_variables": {},
+  "text": ""
+}

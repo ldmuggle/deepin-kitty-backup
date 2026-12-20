@@ -1,0 +1,93 @@
+# Starship prompt · Maple Mono NF CN + Tokyo Night palette
+"$schema" = "https://starship.rs/config-schema.json"
+
+add_newline = false
+command_timeout = 500
+scan_timeout = 30
+
+format = """[╭─](fg:blue) $directory$git_branch$git_status$time$nodejs$python$rust$package$docker_context$kubernetes$cmd_duration$status
+[╰─](fg:blue) $character """
+
+palette = "tokyo_night"
+
+[palettes.tokyo_night]
+blue = "#7aa2f7"
+purple = "#bb9af7"
+green = "#9ece6a"
+orange = "#ff9e64"
+yellow = "#e0af68"
+red = "#f7768e"
+cyan = "#7dcfff"
+fg = "#c0caf5"
+muted = "#8e96bc"
+
+[directory]
+style = "fg:blue bold"
+format = "[ $path]($style) "
+truncation_length = 4
+truncation_symbol = "…/"
+home_symbol = "~"
+
+[git_branch]
+style = "fg:purple bold"
+symbol = " "
+format = "[$symbol$branch]($style) "
+truncation_length = 24
+truncation_symbol = "…"
+
+[git_status]
+style = "fg:red bold"
+format = '([\[$all_status$ahead_behind\]]($style) )'
+
+[cmd_duration]
+min_time = 500
+style = "fg:yellow bold"
+format = "[ $duration]($style) "
+show_milliseconds = false
+
+[status]
+disabled = false
+style = "fg:red bold"
+format = "[✗ $status]($style) "
+
+[character]
+success_symbol = "[❯](fg:green bold)"
+error_symbol = "[❯](fg:red bold)"
+vimcmd_symbol = "[❮](fg:green bold)"
+
+# ---- 可选模块（常用项） ----
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "fg:cyan bold"
+format = "[󰥔 $time]($style) "
+
+[nodejs]
+symbol = " "
+style = "fg:green bold"
+format = "via [$symbol$version]($style) "
+
+[python]
+symbol = " "
+style = "fg:yellow bold"
+format = "via [$symbol$version]($style) "
+
+[rust]
+symbol = " "
+style = "fg:orange bold"
+format = "via [$symbol$version]($style) "
+
+[package]
+symbol = " "
+style = "fg:purple bold"
+format = "[$symbol$version]($style) "
+
+[docker_context]
+symbol = " "
+style = "fg:cyan bold"
+format = "via [$symbol$context]($style) "
+
+[kubernetes]
+symbol = "󱃾 "
+style = "fg:cyan bold"
+format = "via [$symbol$context( $namespace)]($style) "

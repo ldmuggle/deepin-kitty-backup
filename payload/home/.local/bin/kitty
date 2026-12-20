@@ -1,0 +1,6 @@
+#!/bin/sh
+# Kitty 通过 Fcitx5 的 IBus 兼容接口接收中文输入
+export GLFW_IM_MODULE="${GLFW_IM_MODULE:-ibus}"
+# 兼容 Deepin 默认终端/桌面文件传入的 -e
+if [ "$1" = "-e" ]; then shift; fi
+exec /home/lddeepin/.local/opt/kitty/bin/kitty "$@"

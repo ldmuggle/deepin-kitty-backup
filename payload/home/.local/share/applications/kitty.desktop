@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Kitty
+GenericName=Terminal emulator
+Comment=Fast, feature-rich, GPU based terminal
+TryExec=/home/lddeepin/.local/bin/kitty
+Exec=/home/lddeepin/.local/bin/kitty
+Icon=/home/lddeepin/.local/share/kitty-theme-icons/rendered/dark/256.png
+StartupNotify=true
+StartupWMClass=kitty
+Categories=System;TerminalEmulator;
